@@ -154,7 +154,7 @@ const firstStars = starGlyphs(firstReview.rating)
       </div>
 
       <h1 class="text-ink text-[clamp(38px,5.4vw,66px)] mb-[22px]">
-        Your reviews, answered <em class="accent-voice">in your <span class="accent-underline">voice.<svg class="swash" viewBox="0 0 120 16" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        Review replies that <em class="accent-phrase">sound like <span class="accent-underline">you.<svg class="swash" viewBox="0 0 120 16" preserveAspectRatio="none" aria-hidden="true" focusable="false">
           <path d="M4 10 Q 35 3 62 8 T 116 6"></path>
         </svg></span></em>
       </h1>
@@ -224,18 +224,18 @@ const firstStars = starGlyphs(firstReview.rating)
 </section>
 
 <style>
-  /* Headline accent — "voice." carries the italic Fraunces treatment (the
+  /* Headline accent: "you." carries the italic Fraunces treatment (the
      surrounding <em> gives the whole clause the italic style; italic never
      affects line-wrapping) plus a hand-drawn gold swash underneath. The
-     swash lives on the single word "voice." specifically — not the full
+     swash lives on the single word "you." specifically, not the full
      three-word clause — because at the tested breakpoints (320–1440px) the
      headline wraps that clause differently at every width (sometimes
-     "your voice." shares a line, sometimes "voice." sits alone); a single
+     "like you." shares a line, sometimes "you." sits alone); a single
      word never itself splits across a line-break, so it's the only anchor
      that can host a correctly-sized underline at every width without
      touching the sentence's existing wrap points.
    */
-  .accent-voice {
+  .accent-phrase {
     font-style: italic;
   }
   .accent-underline {

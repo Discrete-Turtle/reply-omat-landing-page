@@ -1,4 +1,4 @@
-/* Fraunces italic is only ever used for the hero accent phrase (.accent-voice
+/* Fraunces italic is only ever used for the hero accent phrase (.accent-phrase
    in Hero.astro), which carries no weight override of its own and so
    inherits the base heading weight (500, set below). The italic axis request
    is narrowed to that single weight instead of the full 400..700 range the

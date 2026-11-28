@@ -84,7 +84,7 @@ wider clay bar bottom-right (`--primary`) = reply. Wordmark: "reply" ink + "omat
    primary "Get Early Access" button.
 
 2. **Hero** — 2-col grid (`1.05fr .95fr`), collapses to 1 col < 860px. Left: "Invite-only beta"
-   badge (pulsing dot), Fraunces headline **"Your reviews, answered in your voice."**,
+   badge (pulsing dot), Fraunces headline **"Review replies that sound like you."** (gold swash on "you."),
    subhead about drafting a reply the moment a review lands and publishing to Google in one tap,
    primary CTA + ghost "See how it works", and a reassurance line "Nothing is posted without
    your approval." Right: an **animated product card** that cycles: review (5 gold stars, "Maria
@@ -95,7 +95,7 @@ wider clay bar bottom-right (`--primary`) = reply. Wordmark: "reply" ink + "omat
    ripple rings animate behind. (Beta caveat: no fake customer logos / trust strip.)
 
 3. **Features** — bento grid (`1.4fr 1fr 1fr`, collapses to 1 col < 860px), varied cell sizes:
-   - **Brand tone control** (tall cell) — pencil icon; "pick a voice: warm, brief, formal"; shows 3 tone pills (Warm active).
+   - **Set your tone once** (tall cell): pencil icon; "pick how you want to come across: warm, brief, formal"; shows 3 tone pills (Warm active).
    - **Approve & publish** — check icon; one tap from draft to live on Google.
    - **Multi-location** — map-pin icon; run every storefront from one place.
    - **Every review, automatically** (wide cell) — inbox icon; connected to the Google Business
@@ -105,7 +105,7 @@ wider clay bar bottom-right (`--primary`) = reply. Wordmark: "reply" ink + "omat
 4. **How it works** — full-width `--board` band; 2-col (`.85fr 1.15fr`), left column sticky.
    Left: eyebrow + Fraunces headline "From new review to posted reply in about ten seconds."
    Right: 3 numbered steps with connecting line — (1) A review lands (connected to Google
-   Business profile, flags anything waiting), (2) AI drafts it in your voice (a reply to that specific
+   Business profile, flags anything waiting), (2) AI writes a reply that sounds like you (a reply to that specific
    review, in the chosen tone), (3) You approve, it posts to Google (straight to the listing).
    "About ten seconds" in the headline is the page's only timing claim; don't add others.
 
