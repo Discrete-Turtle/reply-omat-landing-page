@@ -1,0 +1,35 @@
+#!/bin/sh
+# pre-push: refuse direct pushes to main, which only moves through pull requests.
+# Stand-in for GitHub branch protection, unavailable on the private free plan.
+# Enable once per clone: git config core.hooksPath .githooks
+set -e
+
+# Stdin: one line per ref being pushed: <local ref> <local sha> <remote ref> <remote sha>.
+# A branch deletion arrives as "(delete) <zero sha> <remote ref> <remote sha>" and is
+# matched by the same remote_ref test, so deleting main is blocked too.
+# shellcheck disable=SC2034
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$remote_ref" = "refs/heads/main" ] || continue
+
+  if [ "${ALLOW_MAIN_PUSH:-}" = "1" ]; then
+    echo "pre-push: ALLOW_MAIN_PUSH=1 set, letting this push to main through." >&2
+    continue
+  fi
+
+  cat >&2 <<'EOF'
+
+Push to main rejected: main only moves through pull requests.
+
+Push your branch and open a PR instead:
+
+  git push -u origin <your-branch>
+
+Emergency bypass (a genuine emergency only, CI checks still apply on GitHub):
+
+  ALLOW_MAIN_PUSH=1 git push ...
+  git push --no-verify
+EOF
+  exit 1
+done
+
+exit 0

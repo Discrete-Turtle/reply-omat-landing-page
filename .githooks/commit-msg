@@ -1,0 +1,41 @@
+#!/bin/sh
+# commit-msg: lint the proposed message with the same commitlint config CI uses.
+# Enable once per clone: git config core.hooksPath .githooks
+set -e
+
+msg_file="$1"
+case "$msg_file" in
+  /*) ;;
+  *) msg_file="$PWD/$msg_file" ;;
+esac
+
+# Git may run this from a linked worktree, so resolve the root instead of trusting the CWD.
+repo_root=$(git rev-parse --show-toplevel)
+cd "$repo_root"
+
+if ! command -v npx >/dev/null 2>&1; then
+  echo "commit-msg: npx not found, skipping commitlint. CI will still check this message." >&2
+  exit 0
+fi
+
+if npx --yes --package @commitlint/cli --package @commitlint/config-conventional \
+  commitlint --config commitlint.config.cjs --edit "$msg_file"; then
+  exit 0
+fi
+
+cat >&2 <<'EOF'
+
+Commit message rejected by commitlint (same config as CI).
+
+Most common cause: the subject must start lowercase, so it cannot lead with an
+acronym like SEO, CTA, UI or API. Start with a verb instead:
+
+  bad:  feat: CTA band on pricing
+  good: feat: add CTA band on pricing
+
+Shape: <type>(<optional scope>): <lowercase subject>
+Types: feat fix perf docs chore ci refactor test build revert style
+
+Emergency bypass: git commit --no-verify
+EOF
+exit 1
