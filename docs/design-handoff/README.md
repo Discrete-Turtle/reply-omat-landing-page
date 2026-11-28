@@ -81,7 +81,7 @@ wider clay bar bottom-right (`--primary`) = reply. Wordmark: "reply" ink + "omat
 
 1. **Header** — sticky, blurred, transparent border that appears on scroll (`.scr`). Logo +
    wordmark; nav Features · How it works · Pricing (hidden < 860px); theme toggle (sun/moon);
-   primary "Get Early Access" button.
+   primary "Get early access" button.
 
 2. **Hero** — 2-col grid (`1.05fr .95fr`), collapses to 1 col < 860px. Left: "Invite-only beta"
    badge (pulsing dot), Fraunces headline **"Review replies that sound like you."** (gold swash on "you."),
@@ -112,7 +112,7 @@ wider clay bar bottom-right (`--primary`) = reply. Wordmark: "reply" ink + "omat
 5. **Pricing** — 3 tiers (`repeat(3,1fr)`, collapse to 1 col < 900px), middle highlighted with
    primary border + "Most popular" tag: **Starter €0** (1 location, 30 replies/mo) · **Growth
    €29/mo** (up to 5 locations, unlimited replies, team roles, priority drafting) · **Enterprise
-   Custom** (unlimited, SSO & audit, dedicated support). CTAs "Get Early Access" / "Contact us".
+   Custom** (unlimited, SSO & audit, dedicated support). CTAs "Get early access" / "Contact us".
    Fraunces price numbers; green check ticks on feature lists.
 
 6. **CTA band** — full-width rounded panel with a **fixed terracotta gradient**
@@ -125,7 +125,7 @@ wider clay bar bottom-right (`--primary`) = reply. Wordmark: "reply" ink + "omat
    "© 2026 ReplyOmat". Keep it to these; no mega-footer.
 
 ## CTA wording
-Primary action everywhere is **"Get Early Access"** (request-access, invite-only beta — not a signup).
+Primary action everywhere is **"Get early access"** (request-access, invite-only beta, not a signup).
 
 ## Hard constraints
 - Fully responsive 320 → 1440+, no horizontal overflow. **Grid columns must be classes** so
