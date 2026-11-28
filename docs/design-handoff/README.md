@@ -105,8 +105,9 @@ wider clay bar bottom-right (`--primary`) = reply. Wordmark: "reply" ink + "omat
 4. **How it works** — full-width `--board` band; 2-col (`.85fr 1.15fr`), left column sticky.
    Left: eyebrow + Fraunces headline "From new review to posted reply in about ten seconds."
    Right: 3 numbered steps with connecting line — (1) A review lands (connected to Google
-   Business profile, flags anything waiting), (2) AI drafts it in your voice (personalized, not a
-   template), (3) You approve, it posts to Google (live on the listing instantly).
+   Business profile, flags anything waiting), (2) AI drafts it in your voice (a reply to that specific
+   review, in the chosen tone), (3) You approve, it posts to Google (straight to the listing).
+   "About ten seconds" in the headline is the page's only timing claim; don't add others.
 
 5. **Pricing** — 3 tiers (`repeat(3,1fr)`, collapse to 1 col < 900px), middle highlighted with
    primary border + "Most popular" tag: **Starter €0** (1 location, 30 replies/mo) · **Growth
