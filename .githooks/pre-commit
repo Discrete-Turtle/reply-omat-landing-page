@@ -1,0 +1,11 @@
+#!/bin/sh
+# pre-commit: em-dash ban on added lines, and the vendored-skill rename check.
+# Enable once per clone: git config core.hooksPath .githooks
+set -e
+
+repo_root=$(git rev-parse --show-toplevel)
+
+if ! "$repo_root/scripts/check-em-dash.sh" --cached || ! "$repo_root/scripts/check-vendored-skills.sh"; then
+  echo "Emergency bypass: git commit --no-verify" >&2
+  exit 1
+fi
