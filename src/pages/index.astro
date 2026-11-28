@@ -9,6 +9,9 @@ import Pricing from '@/components/Pricing.astro'
 import CtaBand from '@/components/CtaBand.astro'
 import Footer from '@/components/Footer.astro'
 
+const title = 'ReplyOmat: review replies that sound like you'
+const description = 'AI drafts replies to your Google reviews in the tone you set; you approve, it publishes to Google.'
+
 ---
 
 <html lang="en">
@@ -19,15 +22,15 @@ import Footer from '@/components/Footer.astro'
     <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.ico`}/>
     <link rel="apple-touch-icon" href={`${import.meta.env.BASE_URL}apple-touch-icon.png`}/>
     <meta name="generator" content={Astro.generator}/>
-    <title>ReplyOmat — Your reviews, answered in your voice.</title>
-    <meta name="description" content="AI drafts on-brand replies to your Google reviews; you approve, it publishes to Google."/>
-    <meta property="og:title" content="ReplyOmat — Your reviews, answered in your voice."/>
-    <meta property="og:description" content="AI drafts on-brand replies to your Google reviews; you approve, it publishes to Google."/>
+    <title>{title}</title>
+    <meta name="description" content={description}/>
+    <meta property="og:title" content={title}/>
+    <meta property="og:description" content={description}/>
     <meta property="og:url" content="https://replyomat.ai"/>
     <meta property="og:type" content="website"/>
     <meta name="twitter:card" content="summary"/>
-    <meta name="twitter:title" content="ReplyOmat — Your reviews, answered in your voice."/>
-    <meta name="twitter:description" content="AI drafts on-brand replies to your Google reviews; you approve, it publishes to Google."/>
+    <meta name="twitter:title" content={title}/>
+    <meta name="twitter:description" content={description}/>
     <script is:inline>
         (function () {
             document.documentElement.classList.add('js');

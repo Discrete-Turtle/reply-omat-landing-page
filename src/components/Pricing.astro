@@ -3,6 +3,7 @@
  * Pricing — 3-tier plan grid (§5 of the design handoff, reworked 2026-07-26).
  *
  * Real pricing: Starter €5.99/mo · Yearly €9.99/mo · Lifetime €300 once.
+ * Every price and the early-bird cap come from PRICING below; edit them there.
  * Cards are informational — NO per-card CTA; conversion is the shared
  * CtaBand directly below (the scroll chevron in `.pricing-foot` bridges to
  * it via `#get-started`).
@@ -19,6 +20,14 @@
  * `.reveal` elements fade+rise in once via IntersectionObserver, scoped to
  * this section's DOM subtree — see Features.astro for the same pattern.
  */
+const PRICING = {
+  earlyBirdCap: "2,500",
+  anchor: "€10.99",
+  starter: "€5.99",
+  yearly: "€9.99",
+  yearlyTotal: "€119.88",
+  lifetime: "€300",
+}
 ---
 
 <section id="pricing" class="w-full py-16 min-[860px]:py-[74px]">
@@ -26,11 +35,11 @@
     <div class="reveal text-center max-w-[560px] mx-auto mb-11">
       <div class="eyebrow mb-[14px]">Pricing</div>
       <h2 class="text-ink text-[clamp(30px,3.6vw,44px)] mb-3">
-        Lock in early-bird pricing.
+        Early-bird pricing.
       </h2>
       <p class="m-0 text-t2 text-[16px]">
-        Two subscriptions and a one-off Lifetime — the €5.99 rate is locked
-        in for our first 2,500 customers.
+        Two subscriptions and a one-off Lifetime. Our first {PRICING.earlyBirdCap} customers
+        keep the {PRICING.starter} Starter rate for good.
       </p>
     </div>
 
@@ -45,8 +54,8 @@
         </div>
         <span class="pbadge pbadge-gold">Early bird</span>
         <div class="pprice-row">
-          <span class="panchor" aria-hidden="true">€10.99</span>
-          <span class="pprice">€5.99</span><span class="pmo">/mo</span>
+          <span class="panchor" aria-hidden="true">{PRICING.anchor}</span>
+          <span class="pprice">{PRICING.starter}</span><span class="pmo">/mo</span>
         </div>
         <div class="psub text-t3">cancel anytime</div>
         <div class="pfeat flex-1">
@@ -75,7 +84,7 @@
             <span><strong>Under 20 cents a day</strong></span>
           </div>
         </div>
-        <div class="pfoot">€5.99/mo locked in for our first 2,500 customers — then €10.99/mo.</div>
+        <div class="pfoot">{PRICING.starter}/mo is permanent for the first {PRICING.earlyBirdCap} customers. New sign-ups after that pay {PRICING.anchor}/mo.</div>
       </div>
 
       <!-- Yearly (hot) -->
@@ -88,10 +97,10 @@
         </div>
         <span class="pbadge pbadge-pop">Most popular</span>
         <div class="pprice-row">
-          <span class="panchor" aria-hidden="true">€10.99</span>
-          <span class="pprice">€9.99</span><span class="pmo">/mo</span>
+          <span class="panchor" aria-hidden="true">{PRICING.anchor}</span>
+          <span class="pprice">{PRICING.yearly}</span><span class="pmo">/mo</span>
         </div>
-        <div class="psub text-t3">billed annually — €119.88</div>
+        <div class="psub text-t3">{PRICING.yearlyTotal} billed annually</div>
         <div class="pfeat flex-1">
           <div class="pfeat-row">
             <span class="tick" aria-hidden="true">
@@ -124,7 +133,7 @@
         </div>
         <span class="pbadge pbadge-neutral">One-off payment</span>
         <div class="pprice-row">
-          <span class="pprice">€300</span><span class="pmo">once</span>
+          <span class="pprice">{PRICING.lifetime}</span><span class="pmo">once</span>
         </div>
         <div class="psub text-t3">pays for itself in about 30 months</div>
         <div class="pfeat flex-1">

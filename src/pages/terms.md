@@ -1,5 +1,5 @@
 ---
-title: 'Terms of Service — ReplyOmat'
+title: 'Terms of Service | ReplyOmat'
 description: 'The terms that govern your access to and use of the ReplyOmat.ai website and application.'
 path: /terms
 layout: ../layouts/LegalLayout.astro

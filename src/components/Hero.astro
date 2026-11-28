@@ -47,7 +47,7 @@ const REVIEWS: ReviewEntry[] = [
     meta: "Local Guide · 2 days ago",
     review: "Best fries in Porto! The truffle mayo is incredible and the staff were so friendly.",
     reply:
-      "Thank you so much, Maria! The truffle mayo is our little obsession, so glad it won you over. See you next time!",
+      "Maria, the truffle mayo is our little obsession, so it's nice to hear it's yours too!",
   },
   {
     name: "James Whitfield",
@@ -55,7 +55,7 @@ const REVIEWS: ReviewEntry[] = [
     rating: 5,
     meta: "4 days ago",
     review: "Stumbled in after a long walk and left completely won over by the garlic aioli fries.",
-    reply: "Thanks so much, James! Garlic aioli really wins people over every time. Glad it hit the spot after your walk!",
+    reply: "A long walk is the best way to earn a plate of aioli fries, James. Glad you found us.",
   },
   {
     name: "Tiago Rocha",
@@ -63,7 +63,7 @@ const REVIEWS: ReviewEntry[] = [
     rating: 5,
     meta: "Local Guide · 6 days ago",
     review: "Perfect after a night out, the peri-peri sauce is dangerously addictive stuff.",
-    reply: "Obrigado, Tiago! That peri-peri sauce truly has quite the reputation around here. See you again soon!",
+    reply: "Obrigado, Tiago! The peri-peri has a small fan club around here, and you're officially in it.",
   },
   {
     name: "Emma Clarke",
@@ -71,7 +71,7 @@ const REVIEWS: ReviewEntry[] = [
     rating: 4,
     meta: "1 week ago",
     review: "Great fries and lovely staff, though we did wait longer than expected at lunchtime.",
-    reply: "Thanks, Emma! Sorry about the lunch wait, we're adding hands for peak hours. See you again soon!",
+    reply: "Sorry about the lunch wait, Emma. Weekday mornings are much quieter if you're ever nearby.",
   },
   {
     name: "Rui Almeida",
@@ -79,7 +79,7 @@ const REVIEWS: ReviewEntry[] = [
     rating: 5,
     meta: "Local Guide · 1 week ago",
     review: "Came in skeptical about truffle fries and left a fully converted regular. Amazing stuff.",
-    reply: "Conversion officially complete, Rui! Truffle fries do that to people every time. Thanks for the shot!",
+    reply: "Another truffle convert! Glad you gave them a chance, Rui.",
   },
   {
     name: "Sophie Lindqvist",
@@ -87,7 +87,7 @@ const REVIEWS: ReviewEntry[] = [
     rating: 5,
     meta: "5 days ago",
     review: "Cosy little spot near the river, the fries were crunchy and every sauce was fantastic.",
-    reply: "Thank you, Sophie! That riverside stroll pairs perfectly with our sauces. Come back anytime!",
+    reply: "Thank you, Sophie! A walk by the river and a box of fries is pretty much our idea of a good afternoon.",
   },
   {
     name: "Ana Ferreira",
@@ -96,7 +96,7 @@ const REVIEWS: ReviewEntry[] = [
     meta: "Local Guide · 3 days ago",
     review: "Fries were good but service was slow and our order got mixed up with another table's.",
     reply:
-      "So sorry, Ana — that mix-up isn't the experience we want. We're fixing our flow and would love another chance!",
+      "Sorry, Ana, a mixed-up order shouldn't happen. Please give us another try and we'll get it right.",
   },
   {
     name: "Marco Ferretti",
@@ -104,7 +104,7 @@ const REVIEWS: ReviewEntry[] = [
     rating: 5,
     meta: "2 weeks ago",
     review: "Best snack stop in Porto, hands down. The bacon cheddar fries are dangerously good.",
-    reply: "Dangerously good is exactly what we're going for, Marco! Thanks for stopping by, see you again!",
+    reply: "Dangerously good is exactly what we're going for, Marco. Try the peri-peri next time.",
   },
   {
     name: "Daniel O'Connor",
@@ -112,7 +112,7 @@ const REVIEWS: ReviewEntry[] = [
     rating: 4,
     meta: "3 weeks ago",
     review: "Solid fries and friendly service, just wish the portion sizes were a touch bigger.",
-    reply: "Thanks, Daniel! Noted on portion size, we're reviewing that now. Glad the visit was a good one!",
+    reply: "Fair point on the portions, Daniel. Thanks for telling us, and glad the fries hit the spot.",
   },
   {
     name: "Inês Pereira",
@@ -120,7 +120,7 @@ const REVIEWS: ReviewEntry[] = [
     rating: 5,
     meta: "Local Guide · 4 days ago",
     review: "Found this place by accident and it's now my go-to Porto snack stop. Love the house sauce.",
-    reply: "Happy accidents are the best kind, Inês! Thrilled the house sauce won you over. See you soon!",
+    reply: "Happy accidents are the best kind, Inês. Thanks for making us your regular stop!",
   },
 ]
 
@@ -154,19 +154,19 @@ const firstStars = starGlyphs(firstReview.rating)
       </div>
 
       <h1 class="text-ink text-[clamp(38px,5.4vw,66px)] mb-[22px]">
-        Your reviews, answered <em class="accent-voice">in your <span class="accent-underline">voice.<svg class="swash" viewBox="0 0 120 16" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        Review replies that <em class="accent-phrase">sound like <span class="accent-underline">you.<svg class="swash" viewBox="0 0 120 16" preserveAspectRatio="none" aria-hidden="true" focusable="false">
           <path d="M4 10 Q 35 3 62 8 T 116 6"></path>
         </svg></span></em>
       </h1>
 
       <p class="mb-8 max-w-[480px] text-t2 text-[clamp(16px,1.4vw,19px)] leading-[1.6]">
-        ReplyOmat drafts a warm, on-brand reply to every Google review the moment it lands. You
-        read it, tweak it if you like, and publish straight to Google. One tap, no tab-juggling.
+        ReplyOmat drafts a reply to every Google review in the tone you set. You
+        read it, tweak it if you like, and publish straight to Google. It takes one tap.
       </p>
 
       <div class="flex flex-wrap items-center gap-[14px]">
         <button type="button" class="btn-primary">
-          Get Early Access
+          Get early access
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 12h14M12 5l7 7-7 7"></path>
           </svg>
@@ -224,18 +224,18 @@ const firstStars = starGlyphs(firstReview.rating)
 </section>
 
 <style>
-  /* Headline accent — "voice." carries the italic Fraunces treatment (the
+  /* Headline accent: "you." carries the italic Fraunces treatment (the
      surrounding <em> gives the whole clause the italic style; italic never
      affects line-wrapping) plus a hand-drawn gold swash underneath. The
-     swash lives on the single word "voice." specifically — not the full
+     swash lives on the single word "you." specifically, not the full
      three-word clause — because at the tested breakpoints (320–1440px) the
      headline wraps that clause differently at every width (sometimes
-     "your voice." shares a line, sometimes "voice." sits alone); a single
+     "like you." shares a line, sometimes "you." sits alone); a single
      word never itself splits across a line-break, so it's the only anchor
      that can host a correctly-sized underline at every width without
      touching the sentence's existing wrap points.
    */
-  .accent-voice {
+  .accent-phrase {
     font-style: italic;
   }
   .accent-underline {

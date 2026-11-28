@@ -1,5 +1,5 @@
 ---
-title: 'Privacy Policy — ReplyOmat'
+title: 'Privacy Policy | ReplyOmat'
 description: 'How ReplyOmat.ai collects, uses, and protects your data, including Google user data accessed through the Google Business Profile APIs.'
 path: /privacy
 layout: ../layouts/LegalLayout.astro

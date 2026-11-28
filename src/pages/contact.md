@@ -1,5 +1,5 @@
 ---
-title: 'Contact — ReplyOmat'
+title: 'Contact | ReplyOmat'
 description: 'Get in touch with ReplyOmat.ai about the product, your account, privacy, or your data rights.'
 path: /contact
 layout: ../layouts/LegalLayout.astro
